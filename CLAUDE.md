@@ -69,7 +69,7 @@ Three parallel plugin families, each with an identical dynamic-import loader:
 |---|---|---|---|---|
 | `zbuilder/vm/` | `vmProvider(factory, cfg)` | `vmProvider` class | `base.VMProvider` | aws, proxmox, kvm |
 | `zbuilder/dns/` | `dnsProvider(factory, cfg)` | `dnsProvider` class | `base.DNSProvider` | bind, powerdns, aws |
-| `zbuilder/ipam/` | `ipamProvider(factory, cfg)` | `ipamProvider` class | `base.IPAMProvider` | phpipam |
+| `zbuilder/ipam/` | `ipamProvider(factory, cfg)` | `ipamProvider` class | `base.IPAMProvider` | phpipam, tipam |
 
 The loader resolves `factory` through `plugins.load()`, instantiates the class with the provider config and stamps `factory` on it — nothing wraps or delegates, callers hold the provider itself.
 

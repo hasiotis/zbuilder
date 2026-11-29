@@ -65,6 +65,12 @@ zbuilder config provider home-ipam username=<user>
 zbuilder config provider home-ipam password=<password>
 zbuilder config provider home-ipam ipam/subnets=192.168.33.0/24
 
+# or, with tipam (https://github.com/hasiotis/tipam) instead of phpIPAM:
+#   http POST <tipam host>:8000/api/subnet cidr=192.168.33.0 mask=255.255.255.0 gateway=192.168.33.1
+#   zbuilder config provider home-ipam type=tipam
+#   zbuilder config provider home-ipam url=http://<tipam host>:8000
+#   zbuilder config provider home-ipam ipam/subnets=192.168.33.0/24
+
 zbuilder config provider home-pdns type=powerdns
 zbuilder config provider home-pdns url=http://<pdns host>:8081/
 zbuilder config provider home-pdns apikey=<api key>
