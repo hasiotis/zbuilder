@@ -67,6 +67,7 @@ powerdns = "zbuilder.dns.powerdns:dnsProvider"
 
 [project.entry-points."zbuilder.ipam"]
 phpipam = "zbuilder.ipam.phpipam:ipamProvider"
+tipam = "zbuilder.ipam.tipam:ipamProvider"
 
 [dependency-groups]
 dev = [

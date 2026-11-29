@@ -39,7 +39,7 @@ pipx install --force 'zbuilder[proxmox]'
 |---|---|
 | VM   | `aws`, `kvm`, `proxmox` |
 | DNS  | `aws`, `bind`, `powerdns` |
-| IPAM | `phpipam` |
+| IPAM | `phpipam`, `tipam` |
 
 Run `zbuilder providers` to see the settings each one accepts.
 
