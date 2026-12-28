@@ -85,7 +85,7 @@ default-groups = ["dev"]
 # built the normal way at install time, which does need the libvirt headers.
 [[tool.uv.dependency-metadata]]
 name = "libvirt-python"
-version = "12.8.0"
+version = "12.10.0"
 requires-dist = []
 
 [build-system]
